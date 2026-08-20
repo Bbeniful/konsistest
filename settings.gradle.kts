@@ -33,9 +33,8 @@ include(":shared")
 include(":fetureOne-lib")
 include(":fetureOne-repository")
 include(":fetureOne-module")
-
-//include(":fetureTwo-lib")
-//include(":fetureTwo-repository")
-//include(":fetureTwo-module")
+include(":fetureTwo-lib")
+include(":fetureTwo-repository")
+include(":fetureTwo-module")
 
 include(":konsist-test")

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "modules": {
+      "type": "stdio",
+      "command": "go",
+      "args": ["run", "-C", "tooling/Modules", "."]
+    }
+  }
+}

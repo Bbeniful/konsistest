@@ -58,7 +58,7 @@ kotlin {
         commonMain {
             dependencies {
                 implementation(libs.kotlin.stdlib)
-                implementation(projects.fetureTwoLib)
+                api(projects.fetureTwoLib)
             }
         }
 
