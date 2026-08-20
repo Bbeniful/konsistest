@@ -60,8 +60,7 @@ kotlin {
             dependencies {
                 implementation(libs.kotlin.stdlib)
                 implementation(projects.fetureTwoRepository)
-                implementation(projects.fetureTwoLib)
-                implementation(projects.fetureOneModule)
+                api(projects.fetureOneModule)
             }
         }
 
